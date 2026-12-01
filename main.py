@@ -3,6 +3,8 @@
 The program writes exactly one roast line to ``$MAKEFUN_OUTPUT_DIR/entry.txt``
 (fallback ``/output/entry.txt``) and nothing else. The line is pinned by its
 SHA-256, so a tampered copy fails loudly instead of submitting a different line.
+The file is written with no trailing newline, so the bytes on disk are exactly
+the characters of the line — nothing added, nothing stripped.
 
 The line (51 characters, one line, UTF-8):
 
